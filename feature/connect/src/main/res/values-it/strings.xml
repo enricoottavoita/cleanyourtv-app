@@ -37,13 +37,6 @@
     <string name="picker_primary">Usa {name}</string>
     <string name="picker_tertiary">Inserisci l\'indirizzo della TV</string>
 
-    <!-- S1c Inserisci l'indirizzo della TV (foglio) -->
-    <string name="address_title">Scrivi l\'indirizzo della TV</string>
-    <string name="address_body">Sulla TV: Impostazioni > Rete > il nome del tuo Wi-Fi mostra un indirizzo come 192.168.1.50.</string>
-    <string name="address_field_label">Indirizzo della TV</string>
-    <string name="address_error">Non è un indirizzo della tua rete domestica</string>
-    <string name="address_connect">Collega</string>
-
     <!-- S2a Fai entrare il telefono (passaggi) -->
     <string name="door_title">Fai entrare il telefono</string>
     <string name="door_body">Prendi il telecomando della TV. Ci vuole circa un minuto ed è l\'unica parte un po\' laboriosa.</string>
