@@ -4,6 +4,11 @@
     <string name="cyt_close">Chiudi</string>
     <string name="cyt_help">Aiuto</string>
     <string name="cyt_step_counter">%1$d di %2$d</string>
+    <string name="cyt_address_title">Scrivi l\'indirizzo della TV</string>
+    <string name="cyt_address_body">Sulla TV: Impostazioni > Rete > il nome del tuo Wi-Fi mostra un indirizzo come 192.168.1.50.</string>
+    <string name="cyt_address_field_label">Indirizzo della TV</string>
+    <string name="cyt_address_error">Non è un indirizzo della tua rete domestica</string>
+    <string name="cyt_address_connect">Collega</string>
     <string name="cyt_step_counter_extra">%1$d di %2$d · %3$s</string>
 
     <string name="cyt_status_connected">Collegata</string>

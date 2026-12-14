@@ -25,6 +25,7 @@
     <string name="home_tcl_remote_keys">Sulle TCL con Google TV, i tasti Impostazioni (ingranaggio), Netflix e YouTube del telecomando non funzionano con la nuova schermata Home. Per riaverli, scegli Usa la schermata Home della TV.</string>
     <string name="home_row_stock">Usa la schermata Home della TV</string>
     <string name="home_row_stock_note">Riporta la schermata Home della TV. La nostra resta installata, così puoi cambiare di nuovo.</string>
+    <string name="home_google_tv_settings_key">Su Google TV il tasto Impostazioni (l\'ingranaggio) del telecomando apre il pannello delle impostazioni di Google TV, che su molte TV ha anche le impostazioni di immagine e audio per l\'ingresso che stai guardando. Con la nuova schermata Home potrebbe smettere di funzionare. Per riaverlo, scegli Usa la schermata Home della TV.</string>
     <string name="home_drift_banner">Le impostazioni della schermata Home sulla TV sono cambiate dopo che le avevi scelte.</string>
     <string name="home_drift_restore">Invia di nuovo le mie</string>
     <string name="home_applying">Aggiornamento della schermata Home sulla TV...</string>

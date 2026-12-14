@@ -229,6 +229,9 @@
     <string name="debugstep_unknown">Non si capisce</string>
     <string name="debugstep_stuck">Ancora niente? Alcune TV aprono la porta del debug via Wi-Fi solo dopo un riavvio, quindi riavvia la TV una volta. Alcune richiedono anche \"Debug di rete\" o \"Debug wireless\" attivi oltre al debug USB. E la TV potrebbe avere un nuovo indirizzo: lo trovi sulla TV in Impostazioni > Rete.</string>
     <string name="debugstep_report">Segnala un problema</string>
+    <string name="debugstep_address">Scrivi l\'indirizzo della TV</string>
+    <string name="debugstep_row_typed">La TV risponde all\'indirizzo che hai scritto</string>
+    <string name="debugstep_row_typed_no">Controlla l\'indirizzo sulla TV in Impostazioni > Rete. Anche lì il debug USB deve essere attivo.</string>
     <string name="details_copy">Copia i dettagli della connessione</string>
     <string name="details_share">Condividi</string>
     <string name="details_collecting">Controllo il Wi-Fi e le tue TV...</string>

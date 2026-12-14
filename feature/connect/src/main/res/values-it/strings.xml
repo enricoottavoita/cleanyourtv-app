@@ -76,6 +76,9 @@
     <string name="door_connect_failed_title">La TV ha risposto, ma questo telefono non è riuscito a collegarsi</string>
     <string name="door_connect_failed_body">Il collegamento non è riuscito ({kind}). Continuiamo a provare finché questa schermata è aperta.</string>
     <string name="door_connect_failed_hint">Se ADB da un computer funziona ma questa app non raggiunge la TV, potrebbe esserci qualcosa sul telefono che disturba: un limite di rete per app (MIUI, Samsung), una VPN, il DNS privato o i dati mobili. Spegnilo per un momento e riprova.</string>
+    <string name="door_connect_refused_title">Il debug è spento sulla TV</string>
+    <string name="door_connect_refused_body">La TV ha rifiutato il collegamento ({kind}), quindi il debug è spento. Lo spegniamo di proposito quando la configurazione finisce, quindi è normale su una TV che abbiamo già configurato.</string>
+    <string name="door_connect_refused_hint">Per riaccenderlo: sulla TV apri Impostazioni, poi Preferenze dispositivo o Sistema, poi Opzioni sviluppatore, e attiva Debug USB. Continuiamo a provare finché questa schermata è aperta.</string>
     <string name="door_copy_error">Copia l\'errore</string>
     <string name="door_error_copied">Copiato. Incollalo nella tua segnalazione.</string>
     <string name="door_unknown_note">Non conosciamo ancora questa TV esatta. I passaggi di solito sono gli stessi.</string>

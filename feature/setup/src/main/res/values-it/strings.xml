@@ -72,6 +72,7 @@
     <string name="found_replaces_launcher">Sostituisce l\'app della schermata Home già presente su questa TV. Aspetto, ordine delle app, impostazioni e risposte delle schede ripartono da zero.</string>
     <string name="found_tcl_remote_keys">Sulle TCL con Google TV, i tasti Impostazioni (ingranaggio), Netflix e YouTube del telecomando smettono di funzionare con la nuova schermata Home. Per riaverli, scegli Usa la schermata Home della TV nella pagina Schermata Home.</string>
     <string name="found_no_lock">Nessun blocco schermo su questo telefono, quindi non possiamo controllare che sia davvero tu.</string>
+    <string name="found_google_tv_settings_key">Su Google TV il tasto Impostazioni (l\'ingranaggio) del telecomando apre il pannello delle impostazioni di Google TV, che su molte TV ha anche le impostazioni di immagine e audio per l\'ingresso che stai guardando. Con la nuova schermata Home potrebbe smettere di funzionare. Per riaverlo, scegli Usa la schermata Home della TV nella pagina Schermata Home.</string>
     <!-- Modello sconosciuto (nessun profilo) -->
     <string name="found_unknown_title">{count, plural, =0 {Non abbiamo trovato nulla di cui siamo sicuri} one {Abbiamo trovato un elemento di cui siamo sicuri} other {Abbiamo trovato # elementi di cui siamo sicuri}}</string>
     <string name="found_unknown_headline">{count, plural, =0 {Non abbiamo trovato nulla di cui siamo sicuri} one {elemento di cui siamo sicuri} other {elementi di cui siamo sicuri}}</string>
@@ -196,6 +197,8 @@
     <string name="stop_home_unknown_title">La schermata Home della TV è tornata</string>
     <string name="stop_home_unknown_body">Non siamo riusciti a far prendere il comando alla nuova schermata Home su questa TV, quindi abbiamo rimesso la sua. Tutto il resto di quello che abbiamo fatto resta. Per riprovare più tardi, apri Schermata Home per questa TV, oppure mandaci un rapporto così guardiamo questo modello.</string>
     <string name="stop_home_unknown_primary">Segnala un problema</string>
+    <string name="stop_home_low_storage_body">La TV ha quasi finito lo spazio ({free, plural, other {# MB}} liberi), quindi non è stato possibile installare la nuova schermata Home. Resta quella della TV, e tutto il resto di quello che abbiamo fatto resta. Libera spazio sulla TV in Impostazioni > Archiviazione, poi esegui di nuovo la configurazione.</string>
+    <string name="stop_home_chooser_body">{count, plural, one {Sulla TV è installata un\'altra app per la schermata Home ({names}), quindi Android ha chiesto quale usare e il cambio non si è potuto completare. Abbiamo rimesso la schermata Home della TV. Disinstalla quell\'app sulla TV, poi esegui di nuovo la configurazione.} other {Sulla TV sono installate altre app per la schermata Home ({names}), quindi Android ha chiesto quale usare e il cambio non si è potuto completare. Abbiamo rimesso la schermata Home della TV. Disinstallale sulla TV, poi esegui di nuovo la configurazione.}}</string>
     <string name="stop_home_unknown_secondary">OK</string>
     <string name="stop_home_user_said_no_title">La schermata Home della TV è tornata</string>
     <string name="stop_home_user_said_no_body">Rimessa a posto. C\'era qualcosa che non andava, o volevi solo guardare prima?</string>
